@@ -8,7 +8,7 @@
      Resolução recomendada: 1280x360 px (proporção aproximada 16:4).
      Sugestão: Yui sorrindo, tocando guitarra ou fazendo alguma pose divertida.
 -->
-<img src="https://i.pinimg.com/originals/e5/d7/c4/e5d7c4a839ad36f570b52f104b90c259.gif?utm_source=chatgpt.com" alt="Teste" />
+<img src="https://i.pinimg.com/originals/99/bc/b2/99bcb285869491713a2f5b004e0f0250.gif" alt="Yui" width="100%" />
 
 # 🍊 MikanByte
 
@@ -102,6 +102,8 @@ public class MikanByte {
      Exemplo:
      <img src="LINK_DA_IMAGEM" width="250" alt="Yui Hirasawa acenando"/>
 -->
+
+<img src="https://i.pinimg.com/originals/ff/fe/7b/fffe7b70135e98701ebdf995ecc096c8.gif" width="60%" alt="Yui Hirasawa acenando"/>
 
 ### 🍰 Obrigado por visitar meu perfil!
 
