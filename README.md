@@ -1,67 +1,93 @@
-
-<!-- Profile README for WhyJustRen -->
-<!-- Warm amber / burnt orange / dark cocoa -->
+<!-- README de perfil: MikanByte -->
+<!-- Identidade inspirada na energia da Yui Hirasawa -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B2418,50:9C4A1D,100:FF9F43&height=190&section=header&text=Ren&fontSize=58&fontColor=FFF4E8&fontAlignY=35&desc=Java%20Backend%20Developer%20in%20Progress&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Ren - Java Backend Developer in progress"/>
+<!-- IMAGEM PRINCIPAL
+     Coloque aqui uma imagem ou GIF da Yui Hirasawa.
+     Resolução recomendada: 1280x360 px (proporção aproximada 16:4).
+     Sugestão: Yui sorrindo, tocando guitarra ou fazendo alguma pose divertida.
+-->
+<img src="https://i.pinimg.com/originals/e5/d7/c4/e5d7c4a839ad36f570b52f104b90c259.gif?utm_source=chatgpt.com" alt="Teste" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=FFB86C&center=true&vCenter=true&width=650&lines=learning+Java+%26+backend+development;building+my+skills+one+commit+at+a+time;Lua+%2B+Roblox+Studio+as+a+hobby" alt="Animated typing text"/>
+# 🍊 MikanByte
+
+**Programação • Criatividade • Música**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1300&color=C28B48&center=true&vCenter=true&width=650&lines=aprendendo+Java+um+passo+de+cada+vez;transformando+curiosidade+em+projetos;entre+c%C3%B3digo%2C+m%C3%BAsica+e+criatividade;em+busca+do+meu+lugar+na+tecnologia" alt="Textos animados"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-WhyJustRen-FF9F43?style=for-the-badge&logo=github&logoColor=FFF4E8)](https://github.com/WhyJustRen)
-[![Pronouns](https://img.shields.io/badge/pronouns-he%2Fhim-CB6D2A?style=for-the-badge)](https://github.com/WhyJustRen)
+[![GitHub](https://img.shields.io/badge/GitHub-WhyJustRen-DFB95B?style=for-the-badge&logo=github&logoColor=625B4D)](https://github.com/WhyJustRen)
+[![Pronomes](https://img.shields.io/badge/pronomes-ele%2Fdele-AEDCE6?style=for-the-badge&labelColor=625B4D)](https://github.com/WhyJustRen)
 
 </div>
 
 ---
 
-## ☕ A little about me
+## 🍊 Quem está por trás do código?
+
+Oi! Eu sou a MikanByte, uma menina curiosa que gosta de tecnologia, programação e de descobrir como as coisas funcionam.
+
+Estou aprendendo programação, tentando transformar ideias em projetos.
 
 ```java
-public class Ren {
-    String focus = "Java Backend Development";
-    String currentlyLearning = "Java";
-    String hobby = "Lua & Roblox Studio";
-    String motto = "Trying to be myself";
+public class MikanByte {
+    String linguagemAtual = "Java";
+    String objetivo = "Desenvolvimento Full Stack";
+    String hobbies = "Música, Luau e Roblox Studio";
+    String personalidade = "Caos";
+    String lema = "Seja igual a OldStar!";
 }
 ```
 
-- 🍊 I'm learning **Java** with the goal of becoming a backend developer.
-- 🧩 I enjoy understanding how things work, not just making them run.
-- 🛠️ Roblox building and Lua are staying as my creative hobbies.
-- 🌱 Currently rebuilding my Java fundamentals and getting back into coding.
+- ☕ Estudando **Java** e fortalecendo meus fundamentos.
+- 💻 Tenho interesse em **desenvolvimento Full Stack**.
+- 🧩 Gosto de entender a lógica por trás de cada solução.
+- 🎸 Música é uma das minhas grandes fontes de inspiração.
+- 🌱 Sempre existe alguma coisa nova para aprender (ou passar raiva)
 
 ---
 
-## 🧡 My current stack
+## 🎹 Minha caixa de ferramentas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,lua,git,github,idea&theme=dark" alt="Java, Lua, Git, GitHub and IntelliJ IDEA icons"/>
+<img src="https://skillicons.dev/icons?i=java,python,git,github&theme=dark" alt="Java, Lua, Git, GitHub e IntelliJ IDEA"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/estudando-Java-E8C66A?style=flat-square&logo=openjdk&logoColor=625B4D"/>
+<img src="https://img.shields.io/badge/interesse-Full%20Stack-AEDCE6?style=flat-square"/>
+<img src="https://img.shields.io/badge/hobby-Luau%20%26%20Roblox%20Studio-EBA18B?style=flat-square&logo=roblox&logoColor=625B4D"/>
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/learning-Java-FF9F43?style=flat-square&logo=openjdk&logoColor=FFF4E8"/>
-  <img src="https://img.shields.io/badge/focus-Backend-CB6D2A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/hobby-Roblox%20Studio-6B3A20?style=flat-square&logo=roblox&logoColor=FFF4E8"/>
-</p>
-
 ---
 
-## 📊 GitHub corner
+## 🎧 Fora do terminal
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=WhyJustRen&show_icons=true&hide_border=true&title_color=FFB86C&text_color=CBA58B&icon_color=FF9F43&bg_color=1B100B" width="49%" alt="GitHub statistics"/>
+**Um pouco de música, um pouco de código e muita curiosidade.**
 
-<img src="https://streak-stats.demolab.com/?user=WhyJustRen&theme=dark&hide_border=true&background=1B100B&stroke=9C4A1D&ring=FF9F43&fire=FFB86C&currStreakLabel=FFB86C&sideLabels=FFB86C&dates=CBA58B" width="49%" alt="GitHub contribution streak"/>
+*Não precisa ser produtiva o tempo todo, mas não desperdice seu tempo que não está sendo produtiva com coisas inúteis de mais*
+
+</div>
+
+---
+
+## 📊 Meu cantinho no GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=WhyJustRen&show_icons=true&hide_border=true&title_color=E8C66A&text_color=E8E1D2&icon_color=AEDCE6&bg_color=282820" width="49%" alt="Estatísticas do GitHub"/>
+
+<img src="https://streak-stats.demolab.com/?user=WhyJustRen&theme=dark&hide_border=true&background=282820&stroke=82785F&ring=E8C66A&fire=EBA18B&currStreakLabel=E8C66A&sideLabels=AEDCE6&dates=E8E1D2" width="49%" alt="Sequência de contribuições"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=WhyJustRen&bg_color=1B100B&color=FFB86C&line=FF9F43&point=FFD2A1&area=true&hide_border=true" width="98%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=WhyJustRen&bg_color=282820&color=E8C66A&line=AEDCE6&point=EBA18B&area=true&hide_border=true" width="98%" alt="Gráfico de atividades no GitHub"/>
 
 </div>
 
@@ -69,8 +95,16 @@ public class Ren {
 
 <div align="center">
 
-<sub>✦ one step, one commit, one day at a time ✦</sub>
+<!-- IMAGEM FINAL
+     Coloque aqui uma imagem ou GIF menor da Yui.
+     Resolução recomendada: 500x250 px (proporção 2:1).
+     Sugestão: Yui acenando, sorrindo ou segurando um doce.
+     Exemplo:
+     <img src="LINK_DA_IMAGEM" width="250" alt="Yui Hirasawa acenando"/>
+-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9F43,50:9C4A1D,100:3B2418&height=90&section=footer" width="100%" alt="Orange decorative footer"/>
+### 🍰 Obrigado por visitar meu perfil!
+
+<sub>✦ Continue aprendendo, criando e aproveitando a jornada! ✦</sub>
 
 </div>
